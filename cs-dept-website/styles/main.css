@@ -1,0 +1,205 @@
+/* Reset default browser styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* General Body Styles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+    background-color: #f9f9f9;
+    line-height: 1.6;
+}
+
+/* Header Styles */
+header {
+    text-align: center;
+    padding: 20px;
+    background-color: #1e293b;
+    color: #fff;
+}
+
+header .logo {
+    width: 80px;
+    height: auto;
+    margin-bottom: 10px;
+}
+
+header h1 {
+    font-size: 1.8rem;
+    margin-bottom: 5px;
+}
+
+header h2 {
+    font-size: 1rem;
+    font-weight: normal;
+    color: #cbd5e1;
+}
+
+/* Navigation Bar */
+nav {
+    margin-top: 15px;
+}
+
+nav a {
+    margin: 0 10px;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+/* Hero Section */
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: #e2e8f0;
+}
+
+.hero h3 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 1rem;
+    margin-bottom: 20px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #1e293b;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: all 0.2s ease-in-out;
+}
+
+.btn:hover {
+    background-color: #334155;
+    transform: scale(1.05);
+    box-shadow: 0 6px 8px rgba(0,0,0,0.15);
+}
+
+.btn:active {
+    transform: scale(0.98);
+    box-shadow: 0 2px 3px rgba(0,0,0,0.1);
+}
+
+
+/* Quick Links Section */
+.quick-links {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    padding: 40px 20px;
+}
+
+/* Fix for faculty page overlap - only affects faculty page */
+.quick-links.faculty-grid {
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background-color: #fff;
+    padding: 20px;
+    text-align: center;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    text-decoration: none;
+    color: #333;
+    border: 1px solid #e2e8f0;
+    transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+    border-color: #38bdf8;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+    color: #777;
+    background-color: #f1f5f9;
+}
+
+footer .credit {
+    font-size: 12px;
+    color: #999;
+    margin-top: 5px;
+}
+
+/* Faculty photo styling */
+.faculty-photo {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 10px;
+}
+
+/* Make only Ashraful's long email smaller */
+.ashraful-email {
+    font-size: 0.7rem;
+}
+
+/* Gallery options styling -- UPDATED SECTION */
+.gallery-options {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin: 50px 0;
+}
+
+.gallery-options a {
+    padding: 20px 30px;
+    background-color: #fff;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 500;
+    color: #333;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1); /* Added shadow */
+    border: 1px solid #e2e8f0; /* Added border */
+    transition: all 0.2s ease-in-out; /* Changed transition */
+}
+
+.gallery-options a:hover {
+    transform: translateY(-5px) scale(1.05); /* Combined hover effects */
+    box-shadow: 0 6px 8px rgba(0,0,0,0.15); /* Updated hover shadow */
+    border-color: #38bdf8; /* Added border color on hover */
+}
+
+/* Added active state for the gallery buttons */
+.gallery-options a:active {
+    transform: translateY(-2px) scale(0.98);
+    box-shadow: 0 2px 3px rgba(0,0,0,0.1);
+    /* ADD THIS AT THE END OF styles/main.css */
+
+/* Keyframe for a simple fade-in effect */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+/* Animation class to apply the effect */
+.fade-in-on-load {
+    animation: fadeIn 1.2s ease-in-out;
+}
+}
